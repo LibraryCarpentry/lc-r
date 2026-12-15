@@ -452,13 +452,13 @@ sessionInfo()
 ```
 
 ``` output
-R version 4.6.1 (2026-06-24)
+R version 4.6.2 (2026-10-29)
 Platform: x86_64-pc-linux-gnu
-Running under: Ubuntu 24.04.4 LTS
+Running under: Ubuntu 26.04.1 LTS
 
 Matrix products: default
 BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 
 locale:
  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -475,10 +475,10 @@ attached base packages:
 [1] stats     graphics  grDevices utils     datasets  methods   base     
 
 loaded via a namespace (and not attached):
- [1] compiler_4.6.1   cli_3.6.6        tools_4.6.1      pillar_1.11.1   
- [5] otel_0.2.0       glue_1.8.1       yaml_2.3.11.9000 vctrs_0.7.3     
- [9] knitr_1.52       xfun_0.61        lifecycle_1.0.5  rlang_1.3.0     
-[13] renv_1.3.0       evaluate_1.0.5  
+ [1] compiler_4.6.2   cli_3.6.6        tools_4.6.2      pillar_1.11.1   
+ [5] otel_0.3.0       glue_1.8.1       yaml_2.3.11.9000 vctrs_0.7.4     
+ [9] knitr_1.52       xfun_0.63        lifecycle_1.0.5  rlang_1.3.0     
+[13] renv_1.3.1       evaluate_1.0.5  
 ```
 
 ```
